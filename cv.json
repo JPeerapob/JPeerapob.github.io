@@ -133,6 +133,11 @@
       "issuer": "ServiceNow"
     },
     {
+      "name": "ServiceNow Certified Implementation Specialist – Data Foundations (CMDB and CSDM) (CIS-DF)",
+      "issuer": "ServiceNow",
+      "date": "2026-08-06"
+    },
+    {
       "name": "ServiceNow Certified Implementation Specialist – Strategic Portfolio Management (CIS-SPM)",
       "issuer": "ServiceNow",
       "status": "in-progress"
